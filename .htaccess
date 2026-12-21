@@ -1,0 +1,6 @@
+DirectoryIndex index.php
+RewriteEngine On
+RewriteBase /brainactivity/
+
+RewriteCond %{THE_REQUEST} \s/brainactivity/?\s [NC]
+RewriteRule ^$ /brainactivity/index.php [R=302,L]
